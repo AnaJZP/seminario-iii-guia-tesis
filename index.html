@@ -427,6 +427,56 @@
     .gloss dd { color:var(--text-secondary); }
     .src-list { font-size:12px; color:var(--text-secondary); line-height:1.7; padding-left:1.1rem; }
     .src-list a { color:var(--blue-600); }
+    /* METODOLOGÍA */
+    .enf-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; }
+    .enf { border-radius:var(--radius-md); padding:14px; border:0.5px solid var(--border-subtle); border-top:3px solid; background:var(--bg-primary); }
+    .enf.qn { border-top-color:var(--blue-600); } .enf.ql { border-top-color:var(--teal-600); } .enf.mx { border-top-color:var(--amber-600); }
+    .enf-name { font-family:'Playfair Display', serif; font-size:18px; font-weight:600; color:var(--text-primary); }
+    .enf-q { font-size:12px; margin:2px 0 8px; font-weight:500; }
+    .qn .enf-q { color:var(--blue-600); } .ql .enf-q { color:var(--teal-600); } .mx .enf-q { color:var(--amber-600); }
+    .enf ul { list-style:none; display:flex; flex-direction:column; gap:5px; }
+    .enf li { font-size:12.5px; color:var(--text-secondary); line-height:1.55; padding-left:12px; position:relative; }
+    .enf li::before { content:''; position:absolute; left:0; top:8px; width:5px; height:5px; border-radius:50%; background:currentColor; opacity:.5; }
+    .enf li strong { color:var(--text-primary); font-weight:500; }
+    .info-panel .enf-tag, .info-panel .q-note { font-size:11.5px; color:var(--text-muted); line-height:1.6; }
+    .enf-tag { font-size:11px; color:var(--text-muted); margin-top:10px; line-height:1.5; }
+    .th-qn { color:var(--blue-600) !important; } .th-ql { color:var(--teal-600) !important; } .th-mx { color:var(--amber-600) !important; }
+    .scope { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:6px; }
+    .scope-step { background:var(--blue-50); border-radius:var(--radius-md); padding:10px 12px; }
+    .scope-step b { display:block; font-size:13px; font-weight:500; color:var(--blue-800); margin-bottom:3px; }
+    .scope-step span { font-size:12px; color:var(--text-secondary); line-height:1.5; display:block; }
+    .scope-step em { display:block; font-style:normal; font-size:11.5px; color:var(--blue-800); margin-top:6px; line-height:1.5; }
+    .scope-step.here { outline:2px solid var(--blue-600); outline-offset:-2px; }
+    .design-cols { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px; }
+    .design-cols h4 { font-size:13px; font-weight:500; margin-bottom:4px; }
+    .design-cols dl { font-size:12.5px; line-height:1.55; }
+    .design-cols dt { color:var(--text-primary); font-weight:500; margin-top:8px; }
+    .design-cols dd { color:var(--text-secondary); }
+    .flow { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin:4px 0 2px; }
+    .flow span { font-size:11px; padding:2px 8px; border-radius:10px; font-weight:500; background:var(--bg-secondary); color:var(--text-secondary); }
+    .flow span.f-qn { background:var(--blue-50); color:var(--blue-800); } .flow span.f-ql { background:var(--teal-50); color:var(--teal-800); }
+    .flow i { font-size:13px; color:var(--text-muted); }
+    .chooser { display:flex; flex-direction:column; gap:12px; }
+    .ch-q { font-size:13px; color:var(--text-primary); font-weight:500; margin-bottom:6px; }
+    .ch-opts { display:flex; gap:6px; flex-wrap:wrap; }
+    .ch-opt { padding:7px 13px; border-radius:16px; font-size:12.5px; border:0.5px solid var(--border-medium); background:var(--bg-primary); color:var(--text-secondary); cursor:pointer; font-family:'DM Sans', sans-serif; min-height:34px; text-align:left; transition:all 0.15s; }
+    .ch-opt:hover { background:var(--bg-secondary); color:var(--text-primary); }
+    .ch-opt.sel { background:var(--text-primary); color:var(--bg-primary); border-color:var(--text-primary); }
+    .ch-result { margin-top:14px; padding:12px 14px; border-radius:var(--radius-md); background:var(--bg-secondary); font-size:13px; color:var(--text-secondary); line-height:1.65; }
+    .ch-result strong { color:var(--text-primary); font-weight:500; font-size:15px; display:block; margin-bottom:2px; }
+    .ch-bar { display:flex; height:8px; border-radius:4px; overflow:hidden; margin:8px 0 4px; background:var(--border-subtle); }
+    .ch-bar .b-qn { background:var(--blue-600); } .ch-bar .b-ql { background:var(--teal-600); }
+    .same-topic { display:flex; flex-direction:column; gap:8px; }
+    .st { display:grid; grid-template-columns:100px minmax(0,1fr); gap:12px; padding:10px 12px; border-radius:var(--radius-md); background:var(--bg-secondary); font-size:13px; line-height:1.6; color:var(--text-secondary); }
+    .st b { font-weight:500; }
+    .st.qn b { color:var(--blue-600); } .st.ql b { color:var(--teal-600); } .st.mx b { color:var(--amber-600); }
+    @media (max-width: 720px) {
+      .enf-grid, .design-cols { grid-template-columns:1fr; }
+      .scope { grid-template-columns:1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .st { grid-template-columns:1fr; gap:2px; }
+    }
     @media (max-width: 600px) {
       .lad { grid-template-columns:26px minmax(0,1fr); margin-left:0 !important; }
       .lad .lm { grid-column:2; justify-self:start; }
@@ -456,6 +506,7 @@
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('palabras', this)">Palabras clave</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('intro', this)">Introducción</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('capitulos', this)">Capítulos 1 a 3</button>
+    <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('metodologia', this)">Tipos de metodología</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('conclusiones', this)">Conclusiones</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('checklist', this)">Lista de verificación</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('articulo', this)">De tesis a artículo</button>
@@ -726,6 +777,185 @@
     </div>
 
     <div class="elements-grid" id="capitulos-elements"></div>
+  </div>
+
+  <!-- ═══════════ TIPOS DE METODOLOGÍA ═══════════ -->
+  <div class="section" id="tab-metodologia">
+    <div class="info-panel">
+      <p>El <strong>enfoque metodológico</strong> es la forma en que vas a responder tu pregunta de investigación. Hay tres grandes rutas: <strong>cuantitativa</strong>, <strong>cualitativa</strong> y <strong>mixta</strong>. Ninguna es mejor que otra: la correcta es la que responde tu pregunta. Esta sección explica sus diferencias, sus diseños y cómo elegir.</p>
+    </div>
+
+    <div class="hilo-banner">
+      <i class="ti ti-route"></i>
+      <p><strong>Regla de oro:</strong> la pregunta manda sobre el método. Si preguntas <em>cuánto</em>, <em>qué tanto influye</em> o <em>qué relación hay</em>, la ruta es cuantitativa. Si preguntas <em>cómo</em>, <em>por qué</em> o <em>qué significa para los actores</em>, es cualitativa. Si necesitas ambas respuestas, es mixta.</p>
+    </div>
+
+    <!-- Tres enfoques -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-columns-3"></i> Los tres enfoques de un vistazo</p>
+      <div class="enf-grid">
+        <div class="enf qn">
+          <div class="enf-name">Cuantitativo</div>
+          <div class="enf-q">Mide y prueba</div>
+          <ul>
+            <li>Parte de una teoría y plantea hipótesis que se ponen a prueba.</li>
+            <li>Trabaja con datos numéricos: series de tiempo, encuestas, bases oficiales.</li>
+            <li>Usa estadística y econometría.</li>
+            <li>Busca generalizar los resultados a una población.</li>
+            <li>El investigador se mantiene distante del objeto de estudio.</li>
+          </ul>
+          <p class="enf-tag">Lógica deductiva: de la teoría a los datos.</p>
+        </div>
+        <div class="enf ql">
+          <div class="enf-name">Cualitativo</div>
+          <div class="enf-q">Comprende e interpreta</div>
+          <ul>
+            <li>Parte de la realidad para construir explicaciones o teoría.</li>
+            <li>Trabaja con palabras, documentos, observaciones e imágenes.</li>
+            <li>Usa codificación, categorías y análisis de contenido o de discurso.</li>
+            <li>Busca profundidad en pocos casos, no representatividad.</li>
+            <li>El investigador es parte del proceso de interpretación.</li>
+          </ul>
+          <p class="enf-tag">Lógica inductiva: de los datos a la teoría.</p>
+        </div>
+        <div class="enf mx">
+          <div class="enf-name">Mixto</div>
+          <div class="enf-q">Combina ambos</div>
+          <ul>
+            <li>Recolecta datos numéricos y textuales en un mismo estudio.</li>
+            <li>Una parte mide; la otra explica o profundiza.</li>
+            <li>Su elemento central es la <strong>integración</strong> de resultados.</li>
+            <li>Requiere más tiempo y dominio de dos tipos de análisis.</li>
+            <li>Útil cuando un solo enfoque deja la respuesta incompleta.</li>
+          </ul>
+          <p class="enf-tag">Lógica abductiva: va y viene entre teoría y datos.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Comparación detallada -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-table"></i> Comparación detallada</p>
+      <div class="table-scroll">
+        <table class="comparison-table" style="min-width:620px">
+          <thead><tr><th>Aspecto</th><th class="th-qn">Cuantitativo</th><th class="th-ql">Cualitativo</th><th class="th-mx">Mixto</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Pregunta típica</strong></td><td>¿Cuánto? ¿Qué relación hay? ¿Qué efecto tiene?</td><td>¿Cómo? ¿Por qué? ¿Qué significa?</td><td>¿Qué efecto tiene y por qué ocurre?</td></tr>
+            <tr><td><strong>Hipótesis</strong></td><td>Se formula antes y se prueba</td><td>Surge o se afina durante el estudio</td><td>Se prueba en la parte cuantitativa</td></tr>
+            <tr><td><strong>Datos</strong></td><td>Numéricos</td><td>Textos, entrevistas, documentos, observación</td><td>Ambos</td></tr>
+            <tr><td><strong>Muestra</strong></td><td>Grande; probabilística o series completas</td><td>Pequeña e intencional; hasta la saturación</td><td>Una para cada fase, conectadas</td></tr>
+            <tr><td><strong>Instrumentos</strong></td><td>Cuestionarios cerrados, bases de datos, experimentos</td><td>Entrevistas, grupos focales, observación, análisis documental</td><td>Combinación de ambos</td></tr>
+            <tr><td><strong>Análisis</strong></td><td>Estadístico y econométrico</td><td>Codificación y categorización</td><td>Ambos, más su integración</td></tr>
+            <tr><td><strong>Software</strong></td><td>Stata, R, EViews, Python, SPSS</td><td>ATLAS.ti, NVivo, MAXQDA</td><td>Ambos tipos</td></tr>
+            <tr><td><strong>Resultados</strong></td><td>Coeficientes, pruebas, tablas, gráficas</td><td>Categorías, citas textuales, modelos explicativos</td><td>Matrices que comparan ambos resultados</td></tr>
+            <tr><td><strong>Calidad</strong></td><td>Validez y confiabilidad</td><td>Credibilidad, transferibilidad, dependencia y confirmabilidad</td><td>Los dos conjuntos, más la calidad de la integración</td></tr>
+            <tr><td><strong>Generalización</strong></td><td>A la población</td><td>No busca generalizar; puede transferirse a contextos similares</td><td>Depende del diseño</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Alcances -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-stairs-up"></i> Alcances del estudio (sobre todo en la ruta cuantitativa)</p>
+      <p class="panel-intro">Además del enfoque, debes declarar qué tan lejos llega tu estudio. Cada alcance supone los anteriores; una tesis puede combinar dos.</p>
+      <div class="scope">
+        <div class="scope-step"><b>Exploratorio</b><span>Tema poco estudiado; busca familiarizarse y detectar variables.</span><em>Ej.: primeros registros de un nuevo instrumento financiero.</em></div>
+        <div class="scope-step"><b>Descriptivo</b><span>Mide y describe cómo es un fenómeno, sin relacionar variables.</span><em>Ej.: evolución del volumen del MexDer, 2009–2022.</em></div>
+        <div class="scope-step here"><b>Correlacional</b><span>Mide el grado de asociación entre dos o más variables.</span><em>Ej.: relación entre volatilidad cambiaria y volumen negociado.</em></div>
+        <div class="scope-step here"><b>Explicativo</b><span>Busca las causas: por qué ocurre y bajo qué condiciones.</span><em>Ej.: efecto de la volatilidad sobre el volumen, por subperíodos.</em></div>
+      </div>
+      <p class="q-note">Los recuadros marcados corresponden a la tesis de ejemplo de esta guía, que es cuantitativa de alcance correlacional-explicativo.</p>
+    </div>
+
+    <!-- Diseños -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-layout-grid"></i> Diseños de cada enfoque</p>
+      <p class="panel-intro">El enfoque es la ruta; el diseño es el plan concreto. En el capítulo 3 no basta con decir «cuantitativo»: hay que nombrar el diseño.</p>
+      <div class="design-cols">
+        <div>
+          <h4 class="th-qn">Cuantitativos</h4>
+          <dl>
+            <dt>Experimental</dt><dd>El investigador asigna al azar un tratamiento y compara grupos.</dd>
+            <dt>Cuasiexperimental</dt><dd>Compara grupos que no se asignaron al azar; en economía, diferencias en diferencias o regresión discontinua.</dd>
+            <dt>No experimental transversal</dt><dd>Observa variables en un solo momento, como una encuesta.</dd>
+            <dt>No experimental longitudinal</dt><dd>Observa en el tiempo: series de tiempo y datos panel. El más común en tesis de economía.</dd>
+          </dl>
+        </div>
+        <div>
+          <h4 class="th-ql">Cualitativos</h4>
+          <dl>
+            <dt>Estudio de caso</dt><dd>Analiza a fondo una organización, política o evento.</dd>
+            <dt>Teoría fundamentada</dt><dd>Construye una explicación a partir de datos de campo.</dd>
+            <dt>Fenomenológico</dt><dd>Describe cómo viven los actores una experiencia común.</dd>
+            <dt>Etnográfico</dt><dd>Estudia las prácticas de un grupo desde dentro.</dd>
+            <dt>Narrativo</dt><dd>Reconstruye historias de vida o trayectorias.</dd>
+            <dt>Investigación-acción</dt><dd>Diagnostica un problema e interviene para resolverlo.</dd>
+          </dl>
+        </div>
+        <div>
+          <h4 class="th-mx">Mixtos</h4>
+          <dl>
+            <dt>Convergente</dt><dd>Recolecta ambos datos al mismo tiempo y compara los resultados.</dd>
+            <dd><div class="flow"><span class="f-qn">CUAN</span><i class="ti ti-plus"></i><span class="f-ql">CUAL</span><i class="ti ti-arrow-right"></i><span>comparar</span></div></dd>
+            <dt>Explicativo secuencial</dt><dd>Primero mide; luego usa entrevistas para explicar los resultados.</dd>
+            <dd><div class="flow"><span class="f-qn">CUAN</span><i class="ti ti-arrow-right"></i><span class="f-ql">cual</span></div></dd>
+            <dt>Exploratorio secuencial</dt><dd>Primero explora con entrevistas; luego construye y aplica un instrumento cuantitativo.</dd>
+            <dd><div class="flow"><span class="f-ql">CUAL</span><i class="ti ti-arrow-right"></i><span class="f-qn">cuan</span></div></dd>
+          </dl>
+          <p class="q-note">Las mayúsculas indican la fase que tiene más peso.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mismo tema, tres enfoques -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-arrows-split"></i> Un mismo tema, tres enfoques</p>
+      <p class="panel-intro">Con el tema de la tesis de ejemplo, la caída del volumen de futuros del dólar en el MexDer:</p>
+      <div class="same-topic">
+        <div class="st qn"><b>Cuantitativo</b><span>¿Qué efecto tiene la volatilidad cambiaria sobre el volumen de futuros en el MexDer, 2009–2022? Series mensuales, modelo GARCH(1,1) y regresiones por subperíodos.</span></div>
+        <div class="st ql"><b>Cualitativo</b><span>¿Por qué las tesorerías de empresas exportadoras prefieren cubrirse en el CME o en el mercado extrabursátil? Entrevistas semiestructuradas a tesoreros y operadores, codificadas en categorías como costos, liquidez y confianza.</span></div>
+        <div class="st mx"><b>Mixto</b><span>Diseño explicativo secuencial: primero las regresiones muestran que la relación se debilitó después de 2016; después, entrevistas a participantes del mercado explican por qué migró la liquidez.</span></div>
+      </div>
+    </div>
+
+    <!-- Elegir -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-compass"></i> ¿Qué enfoque se ajusta a tu tesis?</p>
+      <p class="panel-intro">Responde las cuatro preguntas para obtener una orientación. Es solo una guía: coméntala con tu director o directora.</p>
+      <div class="chooser" id="chooser"></div>
+      <div class="ch-result" id="ch-result">Responde las preguntas para ver la orientación.</div>
+    </div>
+
+    <!-- Cómo redactar -->
+    <div class="info-panel" style="padding:1rem 1.25rem;margin-bottom:10px">
+      <p class="panel-label" style="margin-bottom:0"><i class="ti ti-pencil"></i> Cómo presentar tu metodología, paso a paso</p>
+    </div>
+    <div class="elements-grid" id="metodologia-elements" style="margin-bottom:1.25rem"></div>
+
+    <!-- Errores comunes -->
+    <div class="info-panel warn-panel">
+      <p class="panel-label"><i class="ti ti-alert-triangle"></i> Errores comunes</p>
+      <div class="flags">
+        <div class="flag"><i class="ti ti-x"></i><span>Llamar «mixta» a una tesis cuantitativa solo porque incluye revisión de literatura o un marco contextual. Lo mixto exige recolectar y analizar datos de ambos tipos.</span></div>
+        <div class="flag"><i class="ti ti-x"></i><span>Elegir el enfoque por preferencia o comodidad, y no por la pregunta de investigación.</span></div>
+        <div class="flag"><i class="ti ti-x"></i><span>Decir «cuantitativo» sin nombrar el diseño, el alcance, el periodo ni las fuentes.</span></div>
+        <div class="flag"><i class="ti ti-x"></i><span>En lo cualitativo, presentar entrevistas sin explicar cómo se eligieron los informantes ni cómo se codificó.</span></div>
+        <div class="flag"><i class="ti ti-x"></i><span>Generalizar a toda la población resultados de pocos casos cualitativos.</span></div>
+        <div class="flag"><i class="ti ti-x"></i><span>En lo mixto, presentar las dos partes por separado sin integrarlas en una conclusión común.</span></div>
+      </div>
+    </div>
+
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-books"></i> Para profundizar</p>
+      <ul class="src-list">
+        <li>Hernández-Sampieri, R. y Mendoza, C. P. (2018). <em>Metodología de la investigación: las rutas cuantitativa, cualitativa y mixta</em>. McGraw-Hill.</li>
+        <li>Creswell, J. W. y Creswell, J. D. (2018). <em>Research design: Qualitative, quantitative, and mixed methods approaches</em> (5.ª ed.). SAGE.</li>
+        <li>Creswell, J. W. y Plano Clark, V. L. (2018). <em>Designing and conducting mixed methods research</em> (3.ª ed.). SAGE.</li>
+        <li>Lincoln, Y. S. y Guba, E. G. (1985). <em>Naturalistic inquiry</em>. SAGE.</li>
+        <li>Wooldridge, J. M. (2020). <em>Introductory econometrics: A modern approach</em> (7.ª ed.). Cengage.</li>
+      </ul>
+    </div>
   </div>
 
   <!-- ═══════════ CONCLUSIONES ═══════════ -->
@@ -1128,6 +1358,7 @@
       <button class="chip" onclick="switchCL('palabras-c', this)">Palabras clave</button>
       <button class="chip" onclick="switchCL('intro-c', this)">Introducción</button>
       <button class="chip" onclick="switchCL('capitulos-c', this)">Capítulos</button>
+      <button class="chip" onclick="switchCL('metodologia-c', this)">Metodología</button>
       <button class="chip" onclick="switchCL('conclusiones-c', this)">Conclusiones</button>
       <button class="chip" onclick="switchCL('articulo-c', this)">De tesis a artículo</button>
       <button class="chip" onclick="switchCL('revistas-c', this)">Revistas</button>
@@ -1144,6 +1375,7 @@
     <div class="cl-section" id="cl-palabras-c"></div>
     <div class="cl-section" id="cl-intro-c"></div>
     <div class="cl-section" id="cl-capitulos-c"></div>
+    <div class="cl-section" id="cl-metodologia-c"></div>
     <div class="cl-section" id="cl-conclusiones-c"></div>
     <div class="cl-section" id="cl-articulo-c"></div>
     <div class="cl-section" id="cl-revistas-c"></div>
@@ -1237,6 +1469,36 @@ const data = {
         desc:'La introducción cierra con un párrafo que describe cómo está organizado el documento. Es una convención académica que facilita la navegación del lector.',
         qs:['¿Se describe brevemente el contenido de cada capítulo?','¿El orden refleja una lógica de construcción argumentativa?','¿Es el último párrafo de la introducción?'],
         ej:'Tres capítulos y conclusiones: (1) marco teórico de la cobertura con futuros; (2) marco contextual del mercado de derivados en México; (3) metodología y análisis de resultados (descripción, contraste con la literatura e implicaciones de política); conclusiones, limitaciones y líneas futuras.' }
+    ]
+  },
+  metodologia: {
+    num:'#E6F1FB', numTxt:'#0C447C', tag:'#E6F1FB', tagTxt:'#185FA5', border:'#185FA5',
+    exBg:'#E6F1FB', exTxt:'#0C447C',
+    elements:[
+      { title:'Declara el enfoque y justifícalo', tag:'Paso 1 · Enfoque',
+        desc:'Empieza diciendo si tu investigación es cuantitativa, cualitativa o mixta, y explica en una o dos oraciones por qué ese enfoque responde tu pregunta. La justificación se apoya en la pregunta y en la literatura, no en preferencias personales.',
+        qs:['¿Nombras el enfoque desde la primera oración?','¿Explicas por qué ese enfoque responde tu pregunta?','¿Citas autores que usaron un enfoque similar para problemas parecidos?'],
+        ej:'La investigación sigue un enfoque cuantitativo, pues busca medir el efecto de la volatilidad cambiaria sobre el volumen negociado, como en los trabajos de Ederington (1979) y estudios posteriores sobre mercados de futuros.' },
+      { title:'Indica alcance y diseño', tag:'Paso 2 · Diseño',
+        desc:'Señala el alcance (exploratorio, descriptivo, correlacional o explicativo) y el diseño específico: experimental, longitudinal, estudio de caso, explicativo secuencial, etcétera.',
+        qs:['¿Declaras el alcance del estudio?','¿Nombras el diseño concreto?','¿El diseño es coherente con el enfoque y la pregunta?'],
+        ej:'Estudio cuantitativo de alcance correlacional-explicativo, con diseño no experimental longitudinal basado en series de tiempo mensuales.' },
+      { title:'Describe población, muestra o casos', tag:'Paso 3 · Unidades',
+        desc:'En lo cuantitativo, define la población, la muestra o el periodo y la frecuencia de los datos. En lo cualitativo, explica cómo elegiste a los informantes o casos (muestreo intencional, bola de nieve) y cuándo alcanzaste la saturación.',
+        qs:['¿Defines el periodo, la frecuencia o el tamaño de la muestra?','¿Explicas los criterios de selección?','En lo cualitativo, ¿indicas cuántas entrevistas hiciste y por qué te detuviste?'],
+        ej:'Cuantitativo: 168 observaciones mensuales, de enero de 2009 a diciembre de 2022. Cualitativo: 12 entrevistas a tesoreros de empresas exportadoras, elegidos por muestreo intencional, hasta la saturación de categorías.' },
+      { title:'Detalla fuentes e instrumentos', tag:'Paso 4 · Datos',
+        desc:'Indica de dónde salen los datos (Banco de México, INEGI, MexDer, CME Group) o qué instrumentos aplicaste (guion de entrevista, cuestionario). Los instrumentos propios van en los anexos.',
+        qs:['¿Cada variable tiene su fuente identificada?','¿Los instrumentos propios están en los anexos?','¿Explicas cómo validaste el cuestionario o el guion de entrevista?'],
+        ej:'Tipo de cambio FIX: Banco de México. Volumen de futuros: MexDer y CME Group. Guion de entrevista semiestructurada: Anexo B.' },
+      { title:'Explica la técnica de análisis', tag:'Paso 5 · Análisis',
+        desc:'En lo cuantitativo, presenta el modelo, sus ecuaciones y las pruebas de diagnóstico. En lo cualitativo, describe el proceso de codificación (abierta, axial) y el software. En lo mixto, explica además en qué momento y cómo integras ambos resultados.',
+        qs:['¿Presentas el modelo o la técnica con sus supuestos?','¿Mencionas las pruebas de diagnóstico o el proceso de codificación?','¿Indicas el software utilizado?','Si es mixto, ¿explicas cómo integras los resultados?'],
+        ej:'La volatilidad se estima con un GARCH(1,1) y su efecto, con regresiones con errores robustos de Newey-West; se aplican pruebas de raíz unitaria y de cambio estructural. Software: Stata 18.' },
+      { title:'Justifica la calidad del estudio', tag:'Paso 6 · Rigor',
+        desc:'Cada enfoque tiene sus propios criterios de calidad. En lo cuantitativo se habla de validez y confiabilidad. En lo cualitativo, de credibilidad, transferibilidad, dependencia y confirmabilidad: por ejemplo, triangulación de fuentes o revisión de las transcripciones por los informantes.',
+        qs:['¿Usas los criterios de calidad que corresponden a tu enfoque?','¿Explicas qué hiciste para cumplirlos?','¿Reconoces las limitaciones del método?'],
+        ej:'Para asegurar la credibilidad, se triangularon las entrevistas con informes de la Comisión Nacional Bancaria y de Valores y se devolvieron las transcripciones a los informantes para su revisión.' }
     ]
   },
   conclusiones: {
@@ -1451,6 +1713,16 @@ const clItems = {
     {id:'i8',t:'Se identifican la variable dependiente e independientes'},
     {id:'i9',t:'Cierra con una descripción de la estructura del documento'}
   ],
+  'metodologia-c':[
+    {id:'m1',t:'El enfoque (cuantitativo, cualitativo o mixto) se desprende de la pregunta de investigación'},
+    {id:'m2',t:'Declaro el alcance del estudio (exploratorio, descriptivo, correlacional o explicativo)'},
+    {id:'m3',t:'Nombro el diseño específico, no solo el enfoque'},
+    {id:'m4',t:'Describo la población, la muestra o los casos y cómo los seleccioné'},
+    {id:'m5',t:'Indico las fuentes de datos o instrumentos y el periodo de estudio'},
+    {id:'m6',t:'Explico la técnica de análisis y el software utilizado'},
+    {id:'m7',t:'Justifico la calidad del estudio con los criterios que corresponden a mi enfoque'},
+    {id:'m8',t:'Si es mixto, explico cómo y en qué momento integro ambos tipos de datos'}
+  ],
   'capitulos-c':[
     {id:'k1',t:'Capítulo 1: todas las citas siguen el formato autor-fecha de APA 7 y aparecen en las referencias'},
     {id:'k2',t:'Capítulo 2: tablas y figuras tienen número en negritas y título en cursiva arriba'},
@@ -1614,6 +1886,7 @@ function updateSummary() {
     {key:'palabras-c',  lbl:'Palabras clave'},
     {key:'intro-c',     lbl:'Introducción'},
     {key:'capitulos-c', lbl:'Capítulos'},
+    {key:'metodologia-c', lbl:'Metodología'},
     {key:'conclusiones-c', lbl:'Conclusiones'},
     {key:'articulo-c',  lbl:'Tesis→Artículo'},
     {key:'revistas-c',  lbl:'Revistas'},
@@ -1637,9 +1910,54 @@ function updateSummary() {
 }
 
 /* ── INIT ───────────────────────────────────────────── */
-['resumen','palabras','intro','capitulos','conclusiones','articulo','revistas','perfiles'].forEach(k => buildElements(k+'-elements', k));
+['resumen','palabras','intro','capitulos','metodologia','conclusiones','articulo','revistas','perfiles'].forEach(k => buildElements(k+'-elements', k));
 Object.keys(clItems).forEach(k => buildCL(k));
 updateSummary();
+
+/* ── ORIENTADOR DE ENFOQUE ──────────────────────────── */
+(function () {
+  const preguntas = [
+    { q: '¿Qué busca responder tu pregunta?', o: [['Cuánto, qué relación o qué efecto', 2, 0], ['Cómo o por qué, desde los actores', 0, 2], ['Ambas cosas', 1, 1]] },
+    { q: '¿Con qué datos cuentas o puedes contar?', o: [['Bases numéricas o encuestas', 2, 0], ['Entrevistas, documentos u observación', 0, 2], ['Ambos tipos', 1, 1]] },
+    { q: '¿Qué esperas lograr con tus resultados?', o: [['Generalizar o probar una hipótesis', 2, 0], ['Comprender a fondo pocos casos', 0, 2], ['Medir y luego explicar lo medido', 1, 1]] },
+    { q: '¿Cuánto se ha estudiado tu tema?', o: [['Mucho; hay teoría y modelos claros', 1, 0], ['Poco; hay que explorarlo', 0, 1], ['Hay teoría, pero no explica todo', 1, 1]] }
+  ];
+  const resp = {};
+  const box = document.getElementById('chooser');
+  const out = document.getElementById('ch-result');
+  box.innerHTML = preguntas.map((p, i) =>
+    '<div><div class="ch-q">' + (i + 1) + '. ' + p.q + '</div><div class="ch-opts">' +
+    p.o.map((o, j) => '<button type="button" class="ch-opt" data-q="' + i + '" data-o="' + j + '">' + o[0] + '</button>').join('') +
+    '</div></div>').join('');
+  box.addEventListener('click', e => {
+    const b = e.target.closest('.ch-opt'); if (!b) return;
+    const qi = +b.dataset.q;
+    resp[qi] = +b.dataset.o;
+    box.querySelectorAll('.ch-opt[data-q="' + qi + '"]').forEach(x => x.classList.toggle('sel', x === b));
+    pintar();
+  });
+  function pintar() {
+    const n = Object.keys(resp).length;
+    if (n < preguntas.length) { out.innerHTML = 'Llevas ' + n + ' de ' + preguntas.length + ' respuestas.'; return; }
+    let qn = 0, ql = 0, mixtas = 0;
+    preguntas.forEach((p, i) => { const o = p.o[resp[i]]; qn += o[1]; ql += o[2]; if (o[1] && o[2]) mixtas++; });
+    const tot = qn + ql || 1;
+    const pq = Math.round(qn / tot * 100);
+    let titulo, texto;
+    if (mixtas >= 2 || (pq > 35 && pq < 65)) {
+      titulo = 'Orientación: enfoque mixto';
+      texto = 'Tu pregunta pide medir y también comprender. Considera un diseño explicativo secuencial (primero medir, luego explicar) o convergente. Asegúrate de tener tiempo para ambas fases y de integrar los resultados.';
+    } else if (pq >= 65) {
+      titulo = 'Orientación: enfoque cuantitativo';
+      texto = 'Tu pregunta busca medir relaciones o efectos con datos numéricos. Define el alcance (correlacional o explicativo) y un diseño no experimental longitudinal o cuasiexperimental, según tus datos.';
+    } else {
+      titulo = 'Orientación: enfoque cualitativo';
+      texto = 'Tu pregunta busca comprender procesos o significados en profundidad. Considera un estudio de caso o teoría fundamentada, con entrevistas semiestructuradas y muestreo intencional.';
+    }
+    out.innerHTML = '<strong>' + titulo + '</strong><div class="ch-bar"><div class="b-qn" style="width:' + pq + '%"></div><div class="b-ql" style="width:' + (100 - pq) + '%"></div></div>' +
+      '<span style="font-size:11.5px;color:var(--text-muted)">Cuantitativo ' + pq + '% · Cualitativo ' + (100 - pq) + '%</span><br>' + texto;
+  }
+})();
 
 /* ── CALCULADORA DE CUARTILES ───────────────────────── */
 (function () {
