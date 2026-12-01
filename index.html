@@ -365,6 +365,76 @@
       color: var(--text-secondary); line-height: 1.5;
     }
     .comparison-table tr:last-child td { border-bottom: none; }
+    .comparison-table td:first-child { color: var(--text-primary); }
+
+    /* REVISTAS */
+    .panel-label { font-size:11px; text-transform:uppercase; letter-spacing:0.1em; color:var(--text-muted); font-weight:500; margin-bottom:10px; }
+    .panel-label i { vertical-align:-1px; }
+    .panel-intro { font-size:13px; color:var(--text-secondary); line-height:1.7; margin-bottom:0.9rem; }
+    .info-panel h3 { font-family:'Playfair Display', serif; font-size:18px; font-weight:600; color:var(--text-primary); margin:1.1rem 0 0.4rem; }
+    .info-panel ul.rv-list { padding-left:1.1rem; font-size:13px; color:var(--text-secondary); line-height:1.7; }
+    .info-panel ul.rv-list li { margin-bottom:4px; }
+    .info-panel ul.rv-list strong { color:var(--text-primary); font-weight:500; }
+    .ladder { display:flex; flex-direction:column; gap:6px; }
+    .lad { display:grid; grid-template-columns:30px minmax(0,1fr) auto; gap:12px; align-items:center; padding:10px 14px; border-radius:var(--radius-md); }
+    .lad .ln { width:26px; height:26px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:500; background:var(--bg-primary); color:var(--pink-700); }
+    .lad .lt { font-size:14px; font-weight:500; color:var(--text-primary); }
+    .lad .ld { font-size:12px; color:var(--text-secondary); line-height:1.5; margin-top:1px; }
+    .lad .lm { font-size:11px; padding:3px 9px; border-radius:12px; background:var(--bg-primary); color:var(--text-secondary); white-space:nowrap; }
+    .l1 { background:color-mix(in srgb, var(--pink-600) 6%, transparent); }
+    .l2 { background:color-mix(in srgb, var(--pink-600) 12%, transparent); margin-left:3%; }
+    .l3 { background:color-mix(in srgb, var(--pink-600) 19%, transparent); margin-left:6%; }
+    .l4 { background:color-mix(in srgb, var(--pink-600) 27%, transparent); margin-left:9%; }
+    .l5 { background:color-mix(in srgb, var(--pink-600) 36%, transparent); margin-left:12%; }
+    .ladder-axis { display:flex; justify-content:space-between; font-size:11px; color:var(--text-muted); margin-top:6px; }
+    .news-list { list-style:none; display:flex; flex-direction:column; gap:8px; }
+    .news-list li { display:grid; grid-template-columns:92px minmax(0,1fr); gap:12px; font-size:13px; color:var(--text-secondary); line-height:1.6; }
+    .news-list .nd { font-size:11px; color:var(--pink-600); font-weight:500; padding-top:2px; }
+    .news-list strong { color:var(--text-primary); font-weight:500; }
+    .q-wrap { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:18px; align-items:start; }
+    .q-cells { display:grid; grid-template-columns:repeat(10, minmax(0,1fr)); gap:3px; }
+    .q-cell { aspect-ratio:1; border-radius:3px; display:flex; align-items:center; justify-content:center; font-size:10px; }
+    .qc1 { background:#72243E; color:#fff; } .qc2 { background:#D4537E; color:#fff; } .qc3 { background:#F4C0D1; color:#72243E; } .qc4 { background:#FBEAF0; color:#72243E; }
+    .q-cell.me { outline:2px solid var(--blue-600); outline-offset:1px; font-weight:600; }
+    .q-legend { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:3px; margin-top:6px; font-size:11px; color:var(--text-muted); text-align:center; }
+    .q-calc { background:var(--bg-secondary); border-radius:var(--radius-md); padding:1rem; }
+    .q-calc label { display:block; font-size:12px; color:var(--text-secondary); margin-bottom:3px; }
+    .q-calc input { width:100%; font:16px 'DM Sans', sans-serif; padding:8px 10px; border:0.5px solid var(--border-strong); border-radius:var(--radius-md); background:var(--bg-primary); color:var(--text-primary); min-height:40px; }
+    .q-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+    .q-res { font-family:'Playfair Display', serif; font-size:32px; font-weight:600; color:var(--pink-600); line-height:1; }
+    .q-res span { display:block; font-family:'DM Sans', sans-serif; font-size:12px; font-weight:400; color:var(--text-secondary); margin-top:6px; }
+    .q-note { font-size:11.5px; color:var(--text-muted); line-height:1.6; margin-top:10px; }
+    .formula { font-family:'Playfair Display', serif; font-size:15px; color:var(--text-primary); background:var(--bg-secondary); padding:8px 12px; border-radius:var(--radius-md); margin:6px 0 8px; line-height:1.5; }
+    .model-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:8px; margin-bottom:1rem; }
+    .model { border:0.5px solid var(--border-subtle); border-radius:var(--radius-md); padding:12px; background:var(--bg-primary); }
+    .model.diamond { border-color:var(--teal-600); background:var(--teal-50); }
+    .model-name { font-size:14px; font-weight:500; color:var(--text-primary); margin-bottom:6px; }
+    .model-row { display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--text-secondary); padding:3px 0; border-top:0.5px solid var(--border-subtle); }
+    .model-row b { font-weight:500; white-space:nowrap; }
+    .yes { color:var(--teal-600); } .no { color:var(--pink-600); }
+    .model-desc { font-size:12px; color:var(--text-secondary); line-height:1.55; margin-top:6px; }
+    .warn-panel { background:var(--amber-50); border:0.5px solid var(--amber-600); }
+    .warn-panel .panel-label, .warn-panel h3 { color:var(--amber-800); }
+    .type-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:8px; margin-bottom:0.75rem; }
+    .type-card { background:var(--bg-primary); border-radius:var(--radius-md); padding:10px 12px; }
+    .type-card strong { display:block; font-size:13px; font-weight:500; color:var(--text-primary); margin-bottom:3px; }
+    .type-card span { font-size:12px; color:var(--text-secondary); line-height:1.55; }
+    .flags { display:flex; flex-direction:column; gap:5px; }
+    .flag { display:flex; gap:9px; align-items:flex-start; font-size:13px; color:var(--text-secondary); background:var(--bg-primary); padding:7px 11px; border-radius:var(--radius-md); border-left:2px solid var(--amber-600); line-height:1.55; }
+    .flag i { color:var(--amber-600); flex-shrink:0; margin-top:2px; }
+    .gloss { display:grid; grid-template-columns:minmax(120px, max-content) minmax(0,1fr); gap:8px 16px; font-size:13px; line-height:1.6; }
+    .gloss dt { font-weight:500; color:var(--text-primary); }
+    .gloss dd { color:var(--text-secondary); }
+    .src-list { font-size:12px; color:var(--text-secondary); line-height:1.7; padding-left:1.1rem; }
+    .src-list a { color:var(--blue-600); }
+    @media (max-width: 600px) {
+      .lad { grid-template-columns:26px minmax(0,1fr); margin-left:0 !important; }
+      .lad .lm { grid-column:2; justify-self:start; }
+      .q-wrap { grid-template-columns:1fr; }
+      .news-list li { grid-template-columns:1fr; gap:0; }
+      .gloss { grid-template-columns:1fr; gap:2px; }
+      .gloss dd { margin-bottom:8px; }
+    }
   </style>
 </head>
 <body>
@@ -388,8 +458,9 @@
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('capitulos', this)">Capítulos 1 a 3</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('conclusiones', this)">Conclusiones</button>
     <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('checklist', this)">Lista de verificación</button>
-    <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('articulo', this)">📄 De tesis a artículo</button>
-    <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('perfiles', this)">🎓 Perfil investigador</button>
+    <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('articulo', this)">De tesis a artículo</button>
+    <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('revistas', this)">Revistas y métricas</button>
+    <button class="tab-btn"        role="tab" aria-selected="false" onclick="switchTab('perfiles', this)">Perfil investigador</button>
   </nav>
 
   <!-- ═══════════ ESTRUCTURA ═══════════ -->
@@ -712,7 +783,7 @@
         <a href="https://doaj.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-book-2"></i><div class="rl-info"><span class="rl-name">DOAJ</span><span class="rl-desc">Revistas de acceso abierto verificadas</span></div></a>
         <a href="https://www.latindex.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-globe"></i><div class="rl-info"><span class="rl-name">Latindex 2.0</span><span class="rl-desc">Revistas iberoamericanas indexadas</span></div></a>
         <a href="https://www.scimagojr.com/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-chart-bar"></i><div class="rl-info"><span class="rl-name">Scimago / SJR</span><span class="rl-desc">Rankings y métricas de revistas</span></div></a>
-        <a href="https://beallslist.net/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-alert-triangle"></i><div class="rl-info"><span class="rl-name">Lista de Beall</span><span class="rl-desc">Editoriales potencialmente depredadoras</span></div></a>
+        <a href="https://beallslist.net/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-alert-triangle"></i><div class="rl-info"><span class="rl-name">Lista de Beall</span><span class="rl-desc">Depredadoras (referencia histórica, no oficial)</span></div></a>
         <a href="https://v2.sherpa.ac.uk/romeo/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-file-search"></i><div class="rl-info"><span class="rl-name">Sherpa Romeo</span><span class="rl-desc">Políticas de acceso abierto</span></div></a>
       </div>
     </div>
@@ -754,6 +825,274 @@
     <div class="elements-grid" id="articulo-elements"></div>
   </div>
 
+  <!-- ═══════════ REVISTAS Y MÉTRICAS ═══════════ -->
+  <div class="section" id="tab-revistas">
+    <div class="info-panel">
+      <p>Antes de enviar tu artículo necesitas saber <strong>qué tan buena es la revista</strong>. Su nivel depende de dos cosas: <strong>en qué bases de datos está indexada</strong> (qué tan exigente fue el filtro para entrar) y <strong>qué tanto la citan</strong> comparada con otras revistas de su misma disciplina. Esta sección explica ambas, junto con cuánto cuesta publicar y cómo evitar revistas fraudulentas.</p>
+    </div>
+
+    <div class="hilo-banner">
+      <i class="ti ti-refresh"></i>
+      <p><strong>Actualizado a diciembre de 2026.</strong> Si consultas guías anteriores, verás que mencionan a CONACYT o al antiguo sistema de clasificación de revistas mexicanas. Abajo tienes lo que está vigente hoy.</p>
+    </div>
+
+    <!-- Escalera -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-stairs-up"></i> La escalera de indexación</p>
+      <p class="panel-intro">Cada peldaño es un filtro más exigente. Una revista puede estar en varios a la vez; lo que cuenta es el más alto que alcanza. Dentro de Scopus y Web of Science, además, las revistas se ordenan por cuartiles (Q1 a Q4).</p>
+      <div class="ladder">
+        <div class="lad l1"><span class="ln">1</span><div><div class="lt">Sin indexar o solo en directorio</div><div class="ld">Tiene ISSN y quizá aparece en el Directorio de Latindex, pero nadie evaluó su calidad.</div></div><span class="lm">Sin métrica</span></div>
+        <div class="lad l2"><span class="ln">2</span><div><div class="lt">Latindex Catálogo 2.0 · SNPCyH</div><div class="ld">Cumple criterios de calidad editorial: arbitraje, comité editorial, periodicidad, acceso en línea.</div></div><span class="lm">Cumple / no cumple</span></div>
+        <div class="lad l3"><span class="ln">3</span><div><div class="lt">SciELO · Redalyc · DOAJ</div><div class="ld">Colecciones selectivas de acceso abierto, con evaluación periódica de permanencia.</div></div><span class="lm">Métricas regionales</span></div>
+        <div class="lad l4"><span class="ln">4</span><div><div class="lt">Scopus</div><div class="ld">Base internacional de Elsevier con más de 31 mil revistas revisadas por pares.</div></div><span class="lm">CiteScore · SJR · Q1–Q4</span></div>
+        <div class="lad l5"><span class="ln">5</span><div><div class="lt">Web of Science / JCR</div><div class="ld">Colección Principal de Clarivate. Su Factor de Impacto es la métrica más citada en evaluaciones académicas.</div></div><span class="lm">JIF · Q1–Q4</span></div>
+      </div>
+      <div class="ladder-axis"><span>Menos exigente</span><span>Más exigente</span></div>
+    </div>
+
+    <!-- Novedades -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-calendar-event"></i> Qué cambió en 2025 y 2026</p>
+      <ul class="news-list">
+        <li><span class="nd">Enero 2025</span><span><strong>CONACYT ahora es SECIHTI.</strong> El organismo se llamó CONAHCYT desde 2023 y, desde el 1 de enero de 2025, es la Secretaría de Ciencia, Humanidades, Tecnología e Innovación.</span></li>
+        <li><span class="nd">Abril 2026</span><span><strong>Nuevos criterios del SNII.</strong> Se publicaron el 22 de abril de 2026. La evaluación ya no descansa solo en el número de artículos: considera la trayectoria completa y la calidad.</span></li>
+        <li><span class="nd">Mayo–agosto 2026</span><span><strong>Nuevo padrón de revistas mexicanas: SNPCyH.</strong> El Sistema Nacional de Publicaciones Científicas y Humanísticas reconoce revistas mexicanas de acceso abierto. En agosto reconoció 513 de 637 postulantes. No usa cuartiles: evalúa calidad editorial.</span></li>
+        <li><span class="nd">Junio 2025</span><span><strong>JCR excluye citas a artículos retractados.</strong> Ya no cuentan para el Factor de Impacto. Desde 2023 todas las revistas de la Colección Principal tienen Factor de Impacto.</span></li>
+        <li><span class="nd">Junio 2026</span><span><strong>CiteScore 2025 publicado</strong> por Scopus el 3 de junio de 2026, con más de 31 mil revistas en 334 categorías.</span></li>
+      </ul>
+    </div>
+
+    <!-- Bases -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-database"></i> Las bases de datos e índices</p>
+      <p class="panel-intro">«Indexada» significa que una base evaluó la revista y la aceptó. Cada base tiene su propio filtro y su propia métrica.</p>
+      <div class="table-scroll">
+        <table class="comparison-table" style="min-width:560px">
+          <thead><tr><th>Base</th><th>Qué mide</th><th>Cuartiles</th><th>Acceso</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Web of Science / JCR</strong><br>Clarivate</td><td>Factor de Impacto (JIF): citas en una ventana de 2 años</td><td>Sí, por categoría</td><td>JCR con suscripción institucional; Master Journal List gratuita</td></tr>
+            <tr><td><strong>Scopus</strong><br>Elsevier</td><td>CiteScore: citas en una ventana de 4 años</td><td>Sí, percentil y cuartil</td><td>Gratuito en Scopus Sources</td></tr>
+            <tr><td><strong>SJR</strong><br>SCImago</td><td>Citas de 3 años ponderadas por el prestigio de quien cita (datos de Scopus)</td><td>Sí, por categoría</td><td>Gratuito en scimagojr.com</td></tr>
+            <tr><td><strong>SciELO</strong></td><td>Colección de acceso abierto de Iberoamérica; sus revistas aparecen en el SciELO Citation Index</td><td>No</td><td>Gratuito</td></tr>
+            <tr><td><strong>Redalyc</strong><br>UAEMéx</td><td>Red de revistas de acceso abierto sin cobro, fuerte en ciencias sociales</td><td>No</td><td>Gratuito</td></tr>
+            <tr><td><strong>Latindex</strong></td><td>Calidad editorial. Ojo: el <em>Directorio</em> es solo registro; el <em>Catálogo 2.0</em> sí evalúa (38 características)</td><td>No</td><td>Gratuito</td></tr>
+            <tr><td><strong>SNPCyH</strong><br>SECIHTI</td><td>Padrón oficial de revistas mexicanas de acceso abierto; evalúa calidad editorial e integridad</td><td>No</td><td>Gratuito</td></tr>
+            <tr><td><strong>DOAJ</strong></td><td>Revistas de acceso abierto con estándares de transparencia y arbitraje</td><td>No</td><td>Gratuito</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Cuartiles -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-chart-dots"></i> Cómo funcionan los cuartiles</p>
+      <p class="panel-intro">Un cuartil no es un número fijo: es la posición de la revista dentro de su categoría. Se ordenan todas las revistas de una disciplina de mayor a menor métrica y se dividen en cuatro grupos iguales. Cambia los valores para ver cómo funciona.</p>
+      <div class="q-wrap">
+        <div>
+          <div class="q-cells" id="q-cells" aria-label="Revistas de una categoría ordenadas por métrica"></div>
+          <div class="q-legend"><span>Q1 · 25% superior</span><span>Q2</span><span>Q3</span><span>Q4</span></div>
+        </div>
+        <div class="q-calc">
+          <div class="q-row">
+            <div><label for="q-rank">Posición de la revista</label><input id="q-rank" type="number" min="1" value="7" inputmode="numeric"></div>
+            <div><label for="q-total">Revistas en la categoría</label><input id="q-total" type="number" min="1" value="40" inputmode="numeric"></div>
+          </div>
+          <div class="q-res" id="q-out">Q1</div>
+          <p class="q-note">Cuartil = posición ÷ total (hasta 0.25 es Q1, hasta 0.50 Q2, hasta 0.75 Q3, el resto Q4). Percentil JCR = (total − posición + 0.5) ÷ total × 100. Valores de ejemplo.</p>
+        </div>
+      </div>
+      <h3>No hay un «factor de impacto bueno» universal</h3>
+      <p class="panel-intro" style="margin-bottom:0">En medicina o biología las revistas se citan mucho más que en economía o humanidades. Por eso un Factor de Impacto de 2.0 puede ser Q1 en una categoría y Q3 en otra. Compara siempre una revista contra su propia categoría, y fíjate en cuál: una misma revista puede tener cuartiles distintos en cada categoría donde aparece.</p>
+    </div>
+
+    <!-- Fórmulas -->
+    <div class="example-full">
+      <div class="example-full-header" id="hdr-revistas-formulas" onclick="toggleFull('revistas-formulas')">
+        <span class="ex-badge" style="background:var(--pink-50);color:var(--pink-600)">Para entender</span>
+        <span class="example-full-title">De dónde salen los números: JIF, CiteScore y SJR</span>
+        <i class="ti ti-chevron-down ex-chevron"></i>
+      </div>
+      <div class="example-full-body" id="revistas-formulas">
+        <div class="full-text">
+          <span class="el-label" style="color:var(--pink-600);margin-top:0">Factor de Impacto 2025 (JCR)</span>
+          <div class="formula">citas recibidas en 2025 por artículos de 2023–2024 ÷ artículos citables publicados en 2023–2024</div>
+          Ejemplo ilustrativo: 240 citas ÷ 120 artículos = <strong>2.0</strong>. Se publica en junio del año siguiente.
+          <span class="el-label" style="color:var(--pink-600)">CiteScore 2025 (Scopus)</span>
+          <div class="formula">citas de 2022–2025 a documentos de 2022–2025 ÷ documentos publicados en 2022–2025</div>
+          Ejemplo ilustrativo: 1,200 citas ÷ 400 documentos = <strong>3.0</strong>. Al usar 4 años es más estable y favorece a disciplinas que se citan lentamente, como economía.
+          <span class="el-label" style="color:var(--pink-600)">SJR (SCImago)</span>
+          <div class="formula">citas de 3 años, cada una ponderada por el prestigio de la revista que cita</div>
+          Una cita desde una revista Q1 pesa más que una desde una revista poco citada. No se calcula a mano: se consulta en scimagojr.com.
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabla de niveles -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-list-numbers"></i> Tabla de niveles</p>
+      <p class="panel-intro">Una forma práctica de ubicar una revista: por indexación y cuartil, no por valores absolutos de la métrica.</p>
+      <div class="table-scroll">
+        <table class="comparison-table" style="min-width:520px">
+          <thead><tr><th>Nivel</th><th>Dónde está</th><th>Qué significa en la práctica</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Alto impacto internacional</strong></td><td>JCR o Scopus, Q1</td><td>Máxima visibilidad; revisión larga y tasa de rechazo alta</td></tr>
+            <tr><td><strong>Impacto internacional medio</strong></td><td>JCR o Scopus, Q2–Q3</td><td>Reconocimiento sólido; buena opción para un artículo derivado de tesis</td></tr>
+            <tr><td><strong>Internacional emergente</strong></td><td>JCR o Scopus, Q4</td><td>Ya pasó el filtro internacional aunque se cita poco; frecuente en revistas en español</td></tr>
+            <tr><td><strong>Regional de calidad</strong></td><td>SciELO, Redalyc, DOAJ, SNPCyH, Latindex Catálogo 2.0</td><td>Calidad editorial verificada; muy valiosa para temas de México y América Latina</td></tr>
+            <tr><td><strong>Sin evaluación</strong></td><td>Solo ISSN o Directorio Latindex</td><td>No hay garantía de arbitraje; revisa con mucho cuidado</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Diamante vs paga -->
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-coin"></i> Revistas diamante y revistas de paga: ¿quién paga la publicación?</p>
+      <p class="panel-intro">Publicar siempre cuesta (edición, arbitraje, plataforma). La diferencia está en <strong>quién</strong> lo paga: el lector, el autor o una institución.</p>
+      <div class="model-grid">
+        <div class="model diamond">
+          <div class="model-name">Diamante</div>
+          <div class="model-row"><span>Lector paga</span><b class="yes">No</b></div>
+          <div class="model-row"><span>Autor paga</span><b class="yes">No</b></div>
+          <p class="model-desc">La financian universidades u organismos públicos. Es el modelo dominante en América Latina (Redalyc, SciELO, muchas revistas universitarias).</p>
+        </div>
+        <div class="model">
+          <div class="model-name">Dorado (con APC)</div>
+          <div class="model-row"><span>Lector paga</span><b class="yes">No</b></div>
+          <div class="model-row"><span>Autor paga</span><b class="no">Sí</b></div>
+          <p class="model-desc">Acceso abierto pagado por el autor o su institución mediante un APC (cargo por procesamiento del artículo).</p>
+        </div>
+        <div class="model">
+          <div class="model-name">Híbrido</div>
+          <div class="model-row"><span>Lector paga</span><b>Depende</b></div>
+          <div class="model-row"><span>Autor paga</span><b>Opcional</b></div>
+          <p class="model-desc">Revista de suscripción que permite abrir un artículo si el autor paga el APC, normalmente más caro.</p>
+        </div>
+        <div class="model">
+          <div class="model-name">Suscripción</div>
+          <div class="model-row"><span>Lector paga</span><b class="no">Sí</b></div>
+          <div class="model-row"><span>Autor paga</span><b class="yes">No</b></div>
+          <p class="model-desc">Modelo tradicional: publicar es gratis, pero solo leen quienes tienen suscripción (o la biblioteca de su institución).</p>
+        </div>
+      </div>
+      <h3>¿Cuánto cuesta un APC?</h3>
+      <ul class="rv-list">
+        <li>En editoriales establecidas, la mayoría de los APC está <strong>entre 500 y 3,500 USD</strong>; el promedio global ronda los 1,600–2,000 USD.</li>
+        <li>En revistas de grandes editoriales puede ir de <strong>2,000 a más de 10,000 USD</strong> por artículo.</li>
+        <li>Ejemplo real: IEEE cobra en 2026 <strong>2,160 USD</strong> en sus revistas de acceso abierto y <strong>2,800 USD</strong> en las híbridas.</li>
+        <li>Muchas editoriales ofrecen <strong>descuentos o exenciones</strong> (waivers) a autores de ciertos países o instituciones con convenio. Pregunta antes de enviar.</li>
+      </ul>
+      <h3>Cómo decidir</h3>
+      <ul class="rv-list">
+        <li><strong>Cobrar no es sinónimo de fraude, ni ser gratis de baja calidad.</strong> Hay revistas Q1 diamante y revistas depredadoras con APC. Lo que importa es la indexación y el arbitraje real.</li>
+        <li><strong>Busca primero en revistas diamante de tu área.</strong> Hay revistas latinoamericanas de economía indexadas que no cobran; DOAJ indica en cada ficha si la revista cobra APC.</li>
+        <li><strong>Si una revista cobra, el monto debe estar publicado</strong> en su sitio antes de que envíes, no aparecer hasta después de la aceptación.</li>
+        <li><strong>La ruta verde también cuenta:</strong> aunque publiques en una revista de suscripción, muchas permiten depositar tu versión aceptada en un repositorio institucional. Consúltalo en Sherpa Romeo.</li>
+      </ul>
+    </div>
+
+    <div class="hilo-banner">
+      <i class="ti ti-world"></i>
+      <p><strong>América Latina es referente mundial del acceso abierto sin cobro.</strong> Alrededor del 95% de sus revistas de acceso abierto siguen el modelo diamante, gracias a plataformas públicas como SciELO y Redalyc. En la región también se les llama «acceso abierto no comercial».</p>
+    </div>
+
+    <!-- Depredadoras -->
+    <div class="info-panel warn-panel">
+      <p class="panel-label"><i class="ti ti-alert-triangle"></i> Revistas depredadoras y secuestradas</p>
+      <p class="panel-intro">Publicar en una de estas revistas no se puede deshacer fácilmente: el artículo queda «quemado», daña tu reputación y no cuenta en evaluaciones como las del SNII.</p>
+      <div class="type-grid">
+        <div class="type-card"><strong>Revista depredadora</strong><span>Cobra por publicar pero no hace revisión por pares real. Acepta casi todo, rápido.</span></div>
+        <div class="type-card"><strong>Revista secuestrada (clonada)</strong><span>Un sitio falso copia el nombre, el ISSN y el diseño de una revista legítima, y cobra a los autores en su lugar.</span></div>
+        <div class="type-card"><strong>Métricas falsas</strong><span>Presumen «factores de impacto» de servicios inventados, que no son JCR ni Scopus.</span></div>
+        <div class="type-card"><strong>Congresos depredadores</strong><span>Eventos que cobran inscripción y prometen publicar las ponencias en revistas «indexadas».</span></div>
+      </div>
+      <h3>Señales de alerta</h3>
+      <div class="flags">
+        <div class="flag"><i class="ti ti-mail-exclamation"></i><span>Te invitan a publicar por correo sin conocerte, con halagos genéricos.</span></div>
+        <div class="flag"><i class="ti ti-clock-bolt"></i><span>Prometen aceptación o publicación en días o pocas semanas.</span></div>
+        <div class="flag"><i class="ti ti-receipt"></i><span>El cobro no aparece en el sitio, o lo conoces hasta después de aceptar.</span></div>
+        <div class="flag"><i class="ti ti-users-minus"></i><span>El comité editorial no existe, no se puede verificar o no tiene relación con el tema.</span></div>
+        <div class="flag"><i class="ti ti-chart-arrows"></i><span>Muestran un «factor de impacto» de fuentes desconocidas.</span></div>
+        <div class="flag"><i class="ti ti-category"></i><span>Publican de todo en una sola revista: medicina, ingeniería y economía juntas.</span></div>
+        <div class="flag"><i class="ti ti-world-www"></i><span>El dominio del sitio no coincide con el que aparece en el portal ISSN, DOAJ o la editorial oficial.</span></div>
+      </div>
+      <h3>Cuidado: «está en Scopus» no basta</h3>
+      <p class="panel-intro">Las revistas secuestradas logran que algunos de sus artículos falsos aparezcan en Scopus, e incluso con cuartil Q1 en SCImago. La lista de Retraction Watch ya documenta más de 400 revistas secuestradas, con unas 70 a 80 nuevas cada año. Verifica que el <strong>sitio web</strong> sea el auténtico, no solo el nombre de la revista.</p>
+      <h3>Si ya enviaste a una revista dudosa</h3>
+      <ul class="rv-list" style="margin-bottom:0">
+        <li><strong>No pagues</strong> ni firmes la cesión de derechos.</li>
+        <li><strong>Solicita por escrito el retiro</strong> del manuscrito y guarda la respuesta.</li>
+        <li><strong>Avisa a tu director o directora de tesis</strong> antes de enviarlo a otra revista.</li>
+      </ul>
+    </div>
+
+    <!-- Pasos de verificación -->
+    <div class="info-panel" style="padding:1rem 1.25rem;margin-bottom:10px">
+      <p class="panel-label" style="margin-bottom:0"><i class="ti ti-checklist"></i> Cómo verificar una revista, paso a paso</p>
+    </div>
+    <div class="elements-grid" id="revistas-elements" style="margin-bottom:1.25rem"></div>
+
+    <!-- Glosario -->
+    <div class="example-full">
+      <div class="example-full-header" id="hdr-revistas-glosario" onclick="toggleFull('revistas-glosario')">
+        <span class="ex-badge" style="background:var(--pink-50);color:var(--pink-600)">Glosario</span>
+        <span class="example-full-title">Términos que vas a encontrar</span>
+        <i class="ti ti-chevron-down ex-chevron"></i>
+      </div>
+      <div class="example-full-body" id="revistas-glosario">
+        <dl class="gloss">
+          <dt>Indexada (o indizada)</dt><dd>Aceptada en una base de datos tras una evaluación. No es lo mismo que «registrada» en un directorio.</dd>
+          <dt>Arbitraje</dt><dd>Revisión del artículo por especialistas externos, normalmente anónima (doble ciego).</dd>
+          <dt>Factor de Impacto (JIF)</dt><dd>Promedio de citas por artículo en 2 años, calculado por Clarivate.</dd>
+          <dt>CiteScore</dt><dd>Promedio de citas por documento en 4 años, calculado por Scopus.</dd>
+          <dt>SJR</dt><dd>Métrica de SCImago que pondera las citas según el prestigio de quien cita.</dd>
+          <dt>Cuartil (Q1–Q4)</dt><dd>Posición relativa dentro de una categoría: Q1 es el 25% con mayor métrica.</dd>
+          <dt>Percentil</dt><dd>Porcentaje de revistas de la categoría que quedan por debajo. Percentil 90 = mejor que el 90%.</dd>
+          <dt>Índice h</dt><dd>Una revista tiene índice h = n si n de sus artículos tienen al menos n citas cada uno.</dd>
+          <dt>APC</dt><dd>Article Processing Charge: cargo al autor por publicar en acceso abierto.</dd>
+          <dt>Acceso abierto diamante</dt><dd>Gratis para quien lee y para quien publica; lo financia una institución.</dd>
+          <dt>Ruta verde</dt><dd>Depositar la versión aceptada del artículo en un repositorio abierto.</dd>
+          <dt>SNII</dt><dd>Sistema Nacional de Investigadoras e Investigadores (antes SNI), administrado por SECIHTI.</dd>
+          <dt>SNPCyH</dt><dd>Sistema Nacional de Publicaciones Científicas y Humanísticas: padrón de revistas mexicanas de acceso abierto reconocidas por SECIHTI.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <!-- Herramientas -->
+    <div class="info-panel" style="padding:1rem 1.25rem">
+      <p class="panel-label"><i class="ti ti-tools"></i> Herramientas para consultar</p>
+      <div class="resources-grid">
+        <a href="https://mjl.clarivate.com/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-world-search" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Master Journal List</span><span class="rl-desc">¿Está en Web of Science?</span></div></a>
+        <a href="https://www.scopus.com/sources" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-database" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Scopus Sources</span><span class="rl-desc">CiteScore y percentil gratis</span></div></a>
+        <a href="https://www.scimagojr.com/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-chart-bar" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">SCImago (SJR)</span><span class="rl-desc">Cuartil por categoría</span></div></a>
+        <a href="https://www.redalyc.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-diamond" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Redalyc</span><span class="rl-desc">Revistas diamante de la región</span></div></a>
+        <a href="https://scielo.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-books" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">SciELO</span><span class="rl-desc">Colecciones de acceso abierto</span></div></a>
+        <a href="https://www.latindex.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-globe" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Latindex</span><span class="rl-desc">Revisa que esté en el Catálogo 2.0</span></div></a>
+        <a href="https://secihti.mx/snpcyh/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-flag" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">SNPCyH · SECIHTI</span><span class="rl-desc">Padrón de revistas mexicanas</span></div></a>
+        <a href="https://doaj.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-lock-open" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">DOAJ</span><span class="rl-desc">Acceso abierto verificado y APC</span></div></a>
+        <a href="https://retractionwatch.com/the-retraction-watch-hijacked-journal-checker/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-alert-octagon" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Hijacked Journal Checker</span><span class="rl-desc">Revistas secuestradas (Retraction Watch)</span></div></a>
+        <a href="https://portal.issn.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-barcode" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Portal ISSN</span><span class="rl-desc">Confirma la identidad de la revista</span></div></a>
+        <a href="https://thinkchecksubmit.org/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-shield-check" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Think.Check.Submit</span><span class="rl-desc">Lista para verificar antes de enviar</span></div></a>
+        <a href="https://v2.sherpa.ac.uk/romeo/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-file-search" style="color:var(--pink-600)"></i><div class="rl-info"><span class="rl-name">Sherpa Romeo</span><span class="rl-desc">¿Puedo depositar mi versión?</span></div></a>
+      </div>
+    </div>
+
+    <div class="info-panel">
+      <p class="panel-label"><i class="ti ti-quote"></i> Fuentes de esta sección</p>
+      <ul class="src-list">
+        <li><a href="https://secihti.mx/wp-content/uploads/2026/08/Comunicado_62_25082026.pdf" target="_blank" rel="noopener">SECIHTI, Comunicado 62/2026: resultados del padrón SNPCyH</a></li>
+        <li><a href="https://secihti.mx/wp-content/uploads/2026/05/Lineamientos_SNPCyH_DOF_270526.pdf" target="_blank" rel="noopener">Lineamientos del SNPCyH, DOF 27/05/2026</a></li>
+        <li><a href="https://enbc.secihti.mx/wp-content/uploads/snii/avisos/1.Aviso_de_Criterios_Especificos_de_Evaluacion_SNII.pdf" target="_blank" rel="noopener">SECIHTI, Criterios Específicos de Evaluación del SNII (abril 2026)</a></li>
+        <li><a href="https://clarivate.com/academia-government/blog/journal-citation-reports-2025-addressing-retractions-and-strengthening-research-integrity/" target="_blank" rel="noopener">Clarivate, JCR 2025: retracciones y Factor de Impacto</a></li>
+        <li><a href="https://www.upv.es/entidades/abdc/2026/06/26/citescore-2025-datos-y-presencia-de-polipapers/" target="_blank" rel="noopener">UPV, CiteScore 2025: cobertura</a></li>
+        <li><a href="https://latindex.unam.mx/latindex/documentos/pdfs/Catalogo_2.0_metodologia_v5.pdf" target="_blank" rel="noopener">Latindex, metodología del Catálogo 2.0</a></li>
+        <li><a href="https://casrai.org/guides/article-processing-charges-apc-open-access" target="_blank" rel="noopener">CASRAI, rangos de APC (2026)</a> · <a href="https://open.ieee.org/for-authors/article-processing-charges/" target="_blank" rel="noopener">IEEE, APC 2026</a></li>
+        <li><a href="https://en.wikipedia.org/wiki/Diamond_open_access" target="_blank" rel="noopener">Diamond open access</a> · <a href="https://www.budapestopenaccessinitiative.org/news/best-practices-for-no-fee-oa-journals-and-invitation-to-join-working-group-on-mapping-institutional-investment-in-equitable-oa-shared-in-webinar/" target="_blank" rel="noopener">BOAI, acceso abierto no comercial</a></li>
+        <li><a href="https://retractionwatch.com/2025/12/26/retraction-watch-hijacked-journal-checker-now-has-400-entries" target="_blank" rel="noopener">Retraction Watch, 400 revistas secuestradas</a></li>
+      </ul>
+    </div>
+  </div>
+
   <!-- ═══════════ PERFIL INVESTIGADOR ═══════════ -->
   <div class="section" id="tab-perfiles">
     <div class="info-panel">
@@ -771,7 +1110,7 @@
         <a href="https://orcid.org/register" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-fingerprint" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">ORCID</span><span class="rl-desc">Identificador único universal</span></div></a>
         <a href="https://scholar.google.com/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-school" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">Google Scholar</span><span class="rl-desc">Perfil de citas y métricas</span></div></a>
         <a href="https://www.researchgate.net/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-flask" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">ResearchGate</span><span class="rl-desc">Red social académica</span></div></a>
-        <a href="https://secihti.gob.mx" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-id" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">CVU SECIHTI</span><span class="rl-desc">Currículum oficial México</span></div></a>
+        <a href="https://secihti.mx" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-id" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">CVU SECIHTI</span><span class="rl-desc">Currículum oficial México</span></div></a>
         <a href="https://www.scopus.com/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-database" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">Scopus Author ID</span><span class="rl-desc">Se genera al publicar en Scopus</span></div></a>
         <a href="https://www.webofscience.com/" target="_blank" rel="noopener" class="resource-link"><i class="ti ti-world-search" style="color:var(--indigo-600)"></i><div class="rl-info"><span class="rl-name">Web of Science</span><span class="rl-desc">Perfil Clarivate / Publons</span></div></a>
       </div>
@@ -791,6 +1130,7 @@
       <button class="chip" onclick="switchCL('capitulos-c', this)">Capítulos</button>
       <button class="chip" onclick="switchCL('conclusiones-c', this)">Conclusiones</button>
       <button class="chip" onclick="switchCL('articulo-c', this)">De tesis a artículo</button>
+      <button class="chip" onclick="switchCL('revistas-c', this)">Revistas</button>
       <button class="chip" onclick="switchCL('perfiles-c', this)">Perfil investigador</button>
     </div>
     <div class="checklist-head">
@@ -806,6 +1146,7 @@
     <div class="cl-section" id="cl-capitulos-c"></div>
     <div class="cl-section" id="cl-conclusiones-c"></div>
     <div class="cl-section" id="cl-articulo-c"></div>
+    <div class="cl-section" id="cl-revistas-c"></div>
     <div class="cl-section" id="cl-perfiles-c"></div>
   </div>
 
@@ -983,25 +1324,59 @@ const data = {
         qs:['¿Has buscado en Scopus, WoS o Latindex 2.0 revistas de tu área?','¿Has revisado en qué revistas publican los autores que citas?','¿Conoces el Factor de Impacto, SJR o CiteScore de tus opciones?','¿Verificaste que la revista esté indexada en al menos un índice reconocido?','¿La revista publica artículos con metodología similar?'],
         ej:'Para un artículo sobre derivados en México: Revista Mexicana de Economía y Finanzas (REMEF), Contaduría y Administración (UNAM), Investigación Económica (UNAM), El Trimestre Económico (FCE) o Emerging Markets Review. Verifica la indexación vigente de cada una.' },
       { title:'Verifica que NO sea revista depredadora', tag:'Seguridad · Paso 4',
-        desc:'Las revistas depredadoras cobran por publicar sin revisión por pares real. Publicar en una daña tu reputación y el SECIHTI no reconoce esas publicaciones. Usa Think.Check.Submit y la lista de Beall para verificar antes de enviar.',
-        qs:['¿La revista aparece en DOAJ, Scopus, WoS o Latindex 2.0 Catálogo?','¿El sitio web tiene errores, promete publicación ultra-rápida o carece de ISSN?','¿Has verificado en thinkchecksubmit.org?','¿La editorial aparece en la lista de Beall (beallslist.net)?','¿El comité editorial tiene investigadores reales y verificables?','¿El proceso de revisión por pares está descrito transparentemente?'],
+        desc:'Las revistas depredadoras cobran por publicar sin revisión por pares real. Publicar en una daña tu reputación y el SECIHTI no reconoce esas publicaciones. Usa Think.Check.Submit y el Hijacked Journal Checker de Retraction Watch antes de enviar. La pestaña «Revistas y métricas» explica las señales de alerta y cómo distinguir una revista secuestrada.',
+        qs:['¿La revista aparece en DOAJ, Scopus, WoS o Latindex 2.0 Catálogo?','¿El sitio web tiene errores, promete publicación ultra-rápida o carece de ISSN?','¿Has verificado en thinkchecksubmit.org?','¿La revista aparece en el Hijacked Journal Checker de Retraction Watch?','¿El comité editorial tiene investigadores reales y verificables?','¿El proceso de revisión por pares está descrito transparentemente?'],
         ej:'Red flags: invitaciones no solicitadas por correo, publicación en 2-4 semanas, APC sospechoso, sin indexación reconocida, comité editorial ficticio o con personas sin publicaciones verificables.' },
       { title:'Evalúa costos y tiempos de publicación', tag:'Planeación · Paso 5',
-        desc:'Publicar puede ser gratuito o costar miles de dólares. Muchas revistas latinoamericanas usan el modelo diamante (sin costo para nadie). Otras cobran APC (Article Processing Charges). Investiga antes de enviar y pregunta por waivers.',
+        desc:'Publicar puede ser gratuito o costar miles de dólares. Muchas revistas latinoamericanas usan el modelo diamante (sin costo para nadie). Otras cobran APC (Article Processing Charges). Investiga antes de enviar y pregunta por waivers. La pestaña «Revistas y métricas» compara los modelos diamante, con APC, híbrido y de suscripción.',
         qs:['¿Conoces el costo de publicación (APC) de tus revistas candidatas?','¿Has verificado si ofrecen waiver para instituciones de países en desarrollo?','¿Sabes cuánto tarda el proceso de revisión (promedio 3-6 meses)?','¿Tu institución tiene fondos para apoyar publicaciones?','¿Has considerado revistas sin APC (modelo diamante)?'],
-        ej:'Modelos: (1) Suscripción: gratis para el autor, acceso cerrado. (2) Acceso abierto con APC: $500–$3,000 USD. (3) Diamante: sin costo para nadie — muchas revistas UNAM, UAM y latinoamericanas operan con este modelo.' },
+        ej:'Modelos: (1) Suscripción: gratis para el autor, acceso cerrado. (2) Acceso abierto con APC: por lo general $500–$3,500 USD, y más en grandes editoriales. (3) Diamante: sin costo para nadie — muchas revistas UNAM, UAM y latinoamericanas operan con este modelo.' },
       { title:'Revisa el scope y escribe tu cover letter', tag:'Preparación · Paso 6',
         desc:'El Aims and Scope define qué publica cada revista. Si tu artículo no encaja, será rechazado sin llegar a revisores. La cover letter es tu primera impresión ante el editor: concisa y convincente. Consulta el ejemplo expandible de esta sección.',
         qs:['¿Tu artículo se alinea con el Aims and Scope de la revista?','¿Has revisado artículos recientes para confirmar el encaje?','¿Tu manuscrito cumple con las instrucciones para autores (formato, extensión, citas)?','¿Tu cover letter explica por qué es relevante para ESA revista?','¿Declaras que el manuscrito no está en revisión en otra revista?'],
         ej:'Cover letter en 4 párrafos: (1) título y solicitud, (2) hallazgo principal en 2-3 oraciones, (3) por qué es relevante para ESA revista, (4) declaraciones éticas y de originalidad. Ver modelo completo en el panel expandible de arriba.' },
       { title:'El SECIHTI y las revistas reconocidas', tag:'Contexto México · Paso 7',
-        desc:'El SECIHTI (antes CONACYT) administra el Sistema Nacional de Investigadores. Para ciencias sociales y humanidades, valora publicaciones en JCR (Web of Science), Scopus, Latindex Catálogo 2.0, DOAJ y SciELO. Conocer estos criterios te ayuda a elegir dónde publicar.',
-        qs:['¿Conoces los criterios del SECIHTI para reconocer una revista?','¿La revista está en índices que el SECIHTI reconoce (WoS, Scopus, Latindex 2.0)?','¿Sabes la diferencia entre revistas internacionales vs. nacionales para la evaluación?','¿Tu programa de posgrado tiene requisitos adicionales sobre dónde publicar?'],
-        ej:'El SECIHTI reconoce publicaciones en: Web of Science (JCR), Scopus, y bases complementarias. Las revistas del Catálogo Latindex 2.0, DOAJ y SciELO son especialmente valoradas en ciencias sociales. Consulta criterios vigentes en secihti.gob.mx.' },
+        desc:'La SECIHTI (antes CONACYT y CONAHCYT) administra el Sistema Nacional de Investigadoras e Investigadores (SNII), cuyos Criterios Específicos de Evaluación vigentes se publicaron en abril de 2026: valoran la trayectoria completa y la calidad, no solo el número de artículos. Para revistas mexicanas, la referencia oficial es el padrón del Sistema Nacional de Publicaciones Científicas y Humanísticas (SNPCyH), de 2026. Detalles en la pestaña «Revistas y métricas».',
+        qs:['¿Leíste los Criterios Específicos de Evaluación del SNII vigentes para tu área?','¿La revista está en índices reconocidos (WoS, Scopus, SciELO, Latindex Catálogo 2.0) o en el padrón SNPCyH?','¿Sabes la diferencia entre revistas internacionales vs. nacionales para la evaluación?','¿Tu programa de posgrado tiene requisitos adicionales sobre dónde publicar?'],
+        ej:'Consulta los criterios vigentes del SNII y el padrón SNPCyH en secihti.mx. Para revistas internacionales, verifica su indexación en Web of Science o Scopus; para revistas mexicanas de acceso abierto, revisa si están reconocidas en el SNPCyH.' },
       { title:'Envía y da seguimiento al proceso', tag:'Envío · Paso 8',
         desc:'El envío no termina cuando subes el manuscrito. El proceso de peer review puede incluir rondas de correcciones. Un «Revise and Resubmit» no es un rechazo — es una oportunidad. La mayoría de artículos publicados pasaron por al menos una ronda de revisión.',
         qs:['¿Tienes listos todos los archivos (manuscrito, figuras, tablas, cover letter)?','¿El manuscrito cumple con el formato de la revista?','¿Conoces los dictámenes posibles: Accept, Minor/Major Revisions, Reject?','¿Sabes responder punto por punto a los revisores?','¿Tienes un plan B con otra revista si es rechazado?'],
         ej:'Ante un «Revise and Resubmit»: (1) Lee los comentarios con calma, espera 48h. (2) Haz tabla: comentario del revisor → cambio realizado → ubicación en manuscrito. (3) Sé respetuoso pero defiende tu posición con evidencia. (4) Reenvía en el plazo indicado.' }
+    ]
+  },
+  revistas: {
+    num:'#FBEAF0', numTxt:'#72243E', tag:'#FBEAF0', tagTxt:'#993556', border:'#D4537E',
+    exBg:'#FBEAF0', exTxt:'#72243E',
+    elements:[
+      { title:'Confirma la identidad de la revista', tag:'Paso 1 · ISSN',
+        desc:'Toma el ISSN de la página de la revista y búscalo en el Portal ISSN. El título, la editorial y el país deben coincidir. Si la revista tiene versión impresa y electrónica, tendrá dos ISSN distintos.',
+        qs:['¿El ISSN existe en portal.issn.org?','¿El título y la editorial coinciden exactamente?','¿El sitio web registrado coincide con el que estás visitando?'],
+        ej:'Si el portal ISSN registra la revista con el dominio de una universidad y el sitio donde vas a enviar tiene otro dominio, es una señal clara de revista secuestrada.' },
+      { title:'Revisa si está en Web of Science', tag:'Paso 2 · Internacional',
+        desc:'Busca el título o el ISSN en la Master Journal List de Clarivate, que es gratuita. Te dice en qué índice está (por ejemplo, Social Sciences Citation Index o Emerging Sources Citation Index). El Factor de Impacto y el cuartil se consultan en el JCR con acceso institucional.',
+        qs:['¿Aparece en la Master Journal List?','¿En qué índice de la Colección Principal está?','¿Puedes consultar su JIF y cuartil en el JCR desde tu institución?'],
+        ej:'Una revista en el Emerging Sources Citation Index (ESCI) ya tiene Factor de Impacto desde 2023, aunque suele ubicarse en cuartiles más bajos.' },
+      { title:'Revisa Scopus y su cuartil', tag:'Paso 3 · Internacional',
+        desc:'En Scopus Sources (gratis) consulta el CiteScore y el percentil; en SCImago consulta el SJR y el cuartil. Fíjate en la categoría: una misma revista puede ser Q1 en una y Q3 en otra. Verifica también que la cobertura siga activa y no haya sido descontinuada.',
+        qs:['¿La revista sigue activa en Scopus?','¿Cuál es su cuartil en la categoría más cercana a tu tema?','¿El CiteScore y el SJR del año más reciente son consistentes?'],
+        ej:'Para un artículo sobre derivados financieros, revisa la categoría «Economics and Econometrics» o «Finance», no una categoría general donde la revista luzca mejor.' },
+      { title:'Revisa los índices regionales', tag:'Paso 4 · Iberoamérica',
+        desc:'Para revistas latinoamericanas, revisa SciELO, Redalyc, el Catálogo 2.0 de Latindex (no solo el Directorio), DOAJ y el padrón SNPCyH de SECIHTI. Estar en varios es una buena señal de calidad editorial.',
+        qs:['¿Está en el Catálogo 2.0 de Latindex o solo en el Directorio?','¿Está en SciELO o Redalyc?','¿Es una revista mexicana reconocida en el SNPCyH?'],
+        ej:'«Está en Latindex» no dice mucho por sí solo: el Directorio es un registro sin evaluación. Lo que cuenta es el Catálogo 2.0.' },
+      { title:'Descarta que esté secuestrada o sea depredadora', tag:'Paso 5 · Seguridad',
+        desc:'Busca la revista en el Hijacked Journal Checker de Retraction Watch y revisa las señales de alerta de esta sección. Entra al sitio desde una fuente confiable (portal ISSN, DOAJ, la editorial o universidad) y nunca desde un enlace que te llegó por correo.',
+        qs:['¿Aparece en el Hijacked Journal Checker?','¿Llegaste al sitio desde una fuente confiable y no desde un correo?','¿El comité editorial es real y verificable?','¿El proceso de arbitraje está descrito con claridad?'],
+        ej:'Algunas revistas secuestradas muestran un cuartil Q1 en SCImago porque sus artículos falsos se colaron en Scopus. El cuartil no prueba que el sitio sea auténtico.' },
+      { title:'Revisa el modelo de acceso y los costos', tag:'Paso 6 · Costos',
+        desc:'Averigua si la revista es diamante, dorada con APC, híbrida o de suscripción. Si cobra, el monto debe estar publicado antes de enviar. Pregunta por descuentos o exenciones y si tu institución tiene convenio con la editorial.',
+        qs:['¿La revista cobra APC? ¿Cuánto?','¿El costo está publicado en su sitio?','¿Ofrece exenciones (waivers)?','¿Hay alternativas diamante de nivel similar?'],
+        ej:'Entre dos revistas Q2 de tu área, una diamante y otra con APC de 2,000 USD, la diamante suele ser la mejor primera opción.' },
+      { title:'Contrasta con tus objetivos de evaluación', tag:'Paso 7 · SNII y posgrado',
+        desc:'Si buscas el reconocimiento del SNII, revisa los Criterios Específicos de Evaluación vigentes (abril de 2026) para tu área. Verifica también qué pide tu programa de posgrado para la obtención del grado.',
+        qs:['¿Leíste los criterios vigentes del SNII para tu área?','¿Tu programa pide un nivel mínimo de indexación?','¿Tu director o directora de tesis está de acuerdo con la revista elegida?'],
+        ej:'Los criterios del SNII de 2026 valoran la calidad y la trayectoria completa, no solo el número de artículos: un buen artículo en una revista adecuada vale más que varios en revistas dudosas.' }
     ]
   },
   perfiles: {
@@ -1021,9 +1396,9 @@ const data = {
         qs:['¿Tienes cuenta en researchgate.net?','¿Has completado tu perfil con afiliación, áreas de investigación y habilidades?','¿Has subido tu tesis o ponencias como preprints?','¿Sigues a investigadores clave de tu área?','¿Respondes o participas en las preguntas del foro?'],
         ej:'ResearchGate permite subir preprints (versiones previas a la publicación) de tus trabajos, lo cual aumenta tu visibilidad antes de que el artículo sea aceptado. También puedes solicitar artículos directamente a los autores.' },
       { title:'CVU SECIHTI — Tu currículum oficial', tag:'Obligatorio México · Normativa',
-        desc:'El CVU (Currículum Vitae Único) del SECIHTI (antes CONACYT) es el registro oficial de tu trayectoria académica en México. Es obligatorio para solicitar becas, ingresar al Sistema Nacional de Investigadores, y participar en convocatorias de investigación. Manténlo actualizado siempre.',
+        desc:'El CVU (Currículum Vitae Único) del SECIHTI (antes CONACYT) es el registro oficial de tu trayectoria académica en México. Es obligatorio para solicitar becas, ingresar al Sistema Nacional de Investigadoras e Investigadores (SNII), y participar en convocatorias de investigación. Manténlo actualizado siempre.',
         qs:['¿Tienes tu número de CVU asignado por el SECIHTI?','¿Tu formación académica está completa y actualizada?','¿Has registrado tus productos académicos (tesis, ponencias, publicaciones)?','¿Tu ORCID está vinculado a tu CVU?'],
-        ej:'El CVU se gestiona en la plataforma del SECIHTI (secihti.gob.mx). Necesitas: (1) CURP, (2) correo institucional, (3) datos de tu programa de posgrado. Registra TODO: tesis dirigidas/en curso, ponencias, estancias, cursos impartidos, artículos. Cada producto suma para el SNI.' },
+        ej:'El CVU se gestiona en la plataforma de la SECIHTI (secihti.mx). Necesitas: (1) CURP, (2) correo institucional, (3) datos de tu programa de posgrado. Registra TODO: tesis dirigidas/en curso, ponencias, estancias, cursos impartidos, artículos. Cada producto suma para el SNII.' },
       { title:'Scopus Author ID y Web of Science', tag:'Automático · Al publicar',
         desc:'Estos identificadores se generan automáticamente cuando publicas en revistas indexadas en Scopus (Elsevier) o Web of Science (Clarivate). No puedes crearlos de antemano, pero debes conocerlos y reclamar tu perfil una vez que publiques para que tus métricas se calculen correctamente.',
         qs:['¿Sabes que Scopus Author ID se genera al publicar en una revista Scopus?','¿Conoces Web of Science ResearcherID (ahora integrado con Publons)?','¿Sabes cómo reclamar y corregir tu perfil en ambas plataformas?','¿Has vinculado tu ORCID a estas bases para sincronizar publicaciones?'],
@@ -1110,6 +1485,16 @@ const clItems = {
     {id:'a10',t:'El manuscrito cumple con las instrucciones para autores de la revista'},
     {id:'a11',t:'He verificado que la revista es reconocida por el SECIHTI'},
     {id:'a12',t:'Tengo un plan B con una segunda revista en caso de rechazo'}
+  ],
+  'revistas-c':[
+    {id:'rv1',t:'Confirmé el ISSN y que el sitio web de la revista es el auténtico'},
+    {id:'rv2',t:'Verifiqué su indexación en Web of Science (Master Journal List) y/o Scopus'},
+    {id:'rv3',t:'Conozco su cuartil en la categoría correcta para mi tema'},
+    {id:'rv4',t:'Revisé índices regionales: SciELO, Redalyc, Latindex Catálogo 2.0, DOAJ o SNPCyH'},
+    {id:'rv5',t:'Comprobé que no aparece en el Hijacked Journal Checker'},
+    {id:'rv6',t:'La revista no muestra señales de ser depredadora'},
+    {id:'rv7',t:'Sé si es diamante, con APC, híbrida o de suscripción, y cuánto costaría'},
+    {id:'rv8',t:'Consulté los criterios vigentes del SNII y los requisitos de mi posgrado'}
   ],
   'perfiles-c':[
     {id:'pf1',t:'He creado mi ORCID y lo tengo vinculado a mi institución'},
@@ -1231,6 +1616,7 @@ function updateSummary() {
     {key:'capitulos-c', lbl:'Capítulos'},
     {key:'conclusiones-c', lbl:'Conclusiones'},
     {key:'articulo-c',  lbl:'Tesis→Artículo'},
+    {key:'revistas-c',  lbl:'Revistas'},
     {key:'perfiles-c',  lbl:'Perfiles'}
   ];
   const total   = Object.values(clItems).flat().length;
@@ -1251,9 +1637,35 @@ function updateSummary() {
 }
 
 /* ── INIT ───────────────────────────────────────────── */
-['resumen','palabras','intro','capitulos','conclusiones','articulo','perfiles'].forEach(k => buildElements(k+'-elements', k));
+['resumen','palabras','intro','capitulos','conclusiones','articulo','revistas','perfiles'].forEach(k => buildElements(k+'-elements', k));
 Object.keys(clItems).forEach(k => buildCL(k));
 updateSummary();
+
+/* ── CALCULADORA DE CUARTILES ───────────────────────── */
+(function () {
+  const cells = document.getElementById('q-cells');
+  const rankIn = document.getElementById('q-rank');
+  const totalIn = document.getElementById('q-total');
+  const out = document.getElementById('q-out');
+  const quartile = (r, n) => { const f = r / n; return f <= 0.25 ? 1 : f <= 0.5 ? 2 : f <= 0.75 ? 3 : 4; };
+  function drawQ() {
+    const n = Math.max(1, Math.min(2000, parseInt(totalIn.value, 10) || 1));
+    const r = Math.min(n, Math.max(1, parseInt(rankIn.value, 10) || 1));
+    const pct = ((n - r + 0.5) / n * 100).toFixed(1);
+    out.innerHTML = 'Q' + quartile(r, n) + '<span>Posición ' + r + ' de ' + n + ' · percentil ' + pct + '</span>';
+    const shown = Math.min(n, 100);
+    const mark = shown === n ? r : Math.max(1, Math.round(r * shown / n));
+    let html = '';
+    for (let i = 1; i <= shown; i++) {
+      const real = shown === n ? i : Math.round(i * n / shown);
+      html += '<div class="q-cell qc' + quartile(real, n) + (i === mark ? ' me' : '') + '">' + (shown <= 60 ? i : '') + '</div>';
+    }
+    cells.innerHTML = html;
+  }
+  rankIn.addEventListener('input', drawQ);
+  totalIn.addEventListener('input', drawQ);
+  drawQ();
+})();
 </script>
 </body>
 </html>
